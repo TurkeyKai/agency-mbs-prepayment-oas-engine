@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agency-mbs-prepayment-oas-engine"
+version = "0.1.0"
+description = "Zero-dependency Agency MBS Pass-Through PSA prepayment, WAL, Effective Duration & Negative Convexity engine with LM Studio."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Kai Teng (TurkeyKai)" }]
+dependencies = []
+
+[project.scripts]
+agency-mbs-prepayment-oas-engine = "mbs_oas.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
